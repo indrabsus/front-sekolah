@@ -1,0 +1,31 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <circle cx="773" cy="294" r="2.41" fill="#ffffff" opacity="0.16"/><circle cx="364" cy="509" r="2.64" fill="#ffffff" opacity="0.26"/><circle cx="248" cy="447" r="3.13" fill="#ffffff" opacity="0.18"/><circle cx="711" cy="101" r="2.06" fill="#ffffff" opacity="0.21"/><circle cx="55" cy="509" r="1.21" fill="#ffffff" opacity="0.30"/><circle cx="107" cy="484" r="2.00" fill="#ffffff" opacity="0.24"/><circle cx="264" cy="353" r="3.10" fill="#ffffff" opacity="0.30"/><circle cx="73" cy="87" r="1.65" fill="#ffffff" opacity="0.17"/><circle cx="737" cy="233" r="2.49" fill="#ffffff" opacity="0.23"/><circle cx="766" cy="250" r="2.60" fill="#ffffff" opacity="0.18"/><circle cx="150" cy="243" r="3.23" fill="#ffffff" opacity="0.18"/><circle cx="271" cy="92" r="1.69" fill="#ffffff" opacity="0.27"/><circle cx="349" cy="191" r="2.01" fill="#ffffff" opacity="0.15"/><circle cx="19" cy="176" r="3.02" fill="#ffffff" opacity="0.26"/><circle cx="41" cy="463" r="3.24" fill="#ffffff" opacity="0.13"/><circle cx="347" cy="576" r="2.80" fill="#ffffff" opacity="0.16"/><circle cx="214" cy="287" r="2.49" fill="#ffffff" opacity="0.17"/><circle cx="582" cy="544" r="2.03" fill="#ffffff" opacity="0.28"/><circle cx="493" cy="6" r="2.05" fill="#ffffff" opacity="0.14"/><circle cx="469" cy="377" r="3.09" fill="#ffffff" opacity="0.21"/><circle cx="27" cy="137" r="1.71" fill="#ffffff" opacity="0.12"/><circle cx="520" cy="80" r="1.21" fill="#ffffff" opacity="0.22"/><circle cx="516" cy="243" r="1.90" fill="#ffffff" opacity="0.15"/><circle cx="509" cy="241" r="1.55" fill="#ffffff" opacity="0.14"/><circle cx="162" cy="599" r="1.76" fill="#ffffff" opacity="0.15"/><circle cx="89" cy="288" r="2.59" fill="#ffffff" opacity="0.29"/><line x1="161" y1="56" x2="247" y2="144" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="753" y1="162" x2="832" y2="186" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="522" y1="310" x2="512" y2="282" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="317" y1="582" x2="423" y2="674" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="425" y1="370" x2="376" y2="386" stroke="#ffffff" stroke-width="1" opacity="0.14"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect width="800" height="600" fill="url(#sheen)"/>
+  <g opacity="0.9">
+    <rect x="24" y="24" width="120" height="30" rx="15" fill="#00000030"/>
+    <text x="40" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#ffffffcc">DUMMY</text>
+  </g>
+  <text x="50%" y="88%" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff" opacity="0.95">PERKANTORAN</text>
+  <text x="50%" y="93%" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="500" fill="#ffffffb0">Manajemen Perkantoran</text>
+</svg>

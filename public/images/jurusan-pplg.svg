@@ -1,0 +1,31 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca"/>
+      <stop offset="55%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <circle cx="520" cy="543" r="1.85" fill="#ffffff" opacity="0.14"/><circle cx="183" cy="456" r="1.63" fill="#ffffff" opacity="0.18"/><circle cx="642" cy="203" r="2.56" fill="#ffffff" opacity="0.27"/><circle cx="762" cy="311" r="1.86" fill="#ffffff" opacity="0.20"/><circle cx="356" cy="350" r="1.77" fill="#ffffff" opacity="0.27"/><circle cx="94" cy="468" r="1.29" fill="#ffffff" opacity="0.18"/><circle cx="353" cy="325" r="2.51" fill="#ffffff" opacity="0.24"/><circle cx="588" cy="223" r="3.04" fill="#ffffff" opacity="0.13"/><circle cx="50" cy="244" r="3.11" fill="#ffffff" opacity="0.14"/><circle cx="624" cy="382" r="3.08" fill="#ffffff" opacity="0.19"/><circle cx="613" cy="473" r="2.53" fill="#ffffff" opacity="0.24"/><circle cx="243" cy="532" r="2.89" fill="#ffffff" opacity="0.27"/><circle cx="511" cy="284" r="2.84" fill="#ffffff" opacity="0.17"/><circle cx="164" cy="301" r="1.69" fill="#ffffff" opacity="0.19"/><circle cx="406" cy="530" r="2.10" fill="#ffffff" opacity="0.15"/><circle cx="546" cy="431" r="3.24" fill="#ffffff" opacity="0.13"/><circle cx="574" cy="107" r="1.99" fill="#ffffff" opacity="0.27"/><circle cx="273" cy="40" r="2.21" fill="#ffffff" opacity="0.27"/><circle cx="462" cy="22" r="1.37" fill="#ffffff" opacity="0.18"/><circle cx="777" cy="290" r="2.69" fill="#ffffff" opacity="0.24"/><circle cx="377" cy="60" r="2.48" fill="#ffffff" opacity="0.20"/><circle cx="794" cy="57" r="3.08" fill="#ffffff" opacity="0.26"/><circle cx="506" cy="52" r="3.07" fill="#ffffff" opacity="0.23"/><circle cx="451" cy="392" r="2.19" fill="#ffffff" opacity="0.25"/><circle cx="473" cy="337" r="3.25" fill="#ffffff" opacity="0.13"/><circle cx="294" cy="391" r="2.40" fill="#ffffff" opacity="0.17"/><line x1="229" y1="235" x2="286" y2="171" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="34" y1="61" x2="156" y2="168" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="674" y1="508" x2="653" y2="471" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="245" y1="589" x2="132" y2="657" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="9" y1="230" x2="44" y2="341" stroke="#ffffff" stroke-width="1" opacity="0.14"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect width="800" height="600" fill="url(#sheen)"/>
+  <g opacity="0.9">
+    <rect x="24" y="24" width="120" height="30" rx="15" fill="#00000030"/>
+    <text x="40" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#ffffffcc">DUMMY</text>
+  </g>
+  <text x="50%" y="88%" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff" opacity="0.95">PPLG</text>
+  <text x="50%" y="93%" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="500" fill="#ffffffb0">Pengembangan Perangkat Lunak &amp; Gim</text>
+</svg>

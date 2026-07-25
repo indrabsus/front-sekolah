@@ -1,0 +1,31 @@
+<svg width="800" height="600" viewBox="0 0 800 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#1e40af"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <rect width="800" height="600" fill="url(#grid)"/>
+  <circle cx="34" cy="35" r="1.26" fill="#ffffff" opacity="0.12"/><circle cx="3" cy="334" r="3.27" fill="#ffffff" opacity="0.13"/><circle cx="798" cy="155" r="2.60" fill="#ffffff" opacity="0.26"/><circle cx="306" cy="93" r="1.84" fill="#ffffff" opacity="0.25"/><circle cx="28" cy="584" r="2.75" fill="#ffffff" opacity="0.24"/><circle cx="191" cy="443" r="2.38" fill="#ffffff" opacity="0.21"/><circle cx="192" cy="595" r="1.59" fill="#ffffff" opacity="0.23"/><circle cx="378" cy="412" r="1.91" fill="#ffffff" opacity="0.19"/><circle cx="354" cy="441" r="1.59" fill="#ffffff" opacity="0.28"/><circle cx="227" cy="142" r="2.00" fill="#ffffff" opacity="0.19"/><circle cx="789" cy="218" r="2.21" fill="#ffffff" opacity="0.27"/><circle cx="221" cy="550" r="1.70" fill="#ffffff" opacity="0.21"/><circle cx="143" cy="333" r="2.33" fill="#ffffff" opacity="0.24"/><circle cx="191" cy="401" r="2.92" fill="#ffffff" opacity="0.25"/><circle cx="325" cy="571" r="1.97" fill="#ffffff" opacity="0.15"/><circle cx="475" cy="368" r="1.84" fill="#ffffff" opacity="0.14"/><circle cx="720" cy="162" r="3.30" fill="#ffffff" opacity="0.23"/><circle cx="399" cy="303" r="1.68" fill="#ffffff" opacity="0.19"/><circle cx="154" cy="48" r="2.00" fill="#ffffff" opacity="0.20"/><circle cx="508" cy="502" r="2.62" fill="#ffffff" opacity="0.17"/><circle cx="177" cy="145" r="2.27" fill="#ffffff" opacity="0.29"/><circle cx="515" cy="372" r="2.08" fill="#ffffff" opacity="0.17"/><circle cx="88" cy="18" r="2.35" fill="#ffffff" opacity="0.19"/><circle cx="192" cy="499" r="3.04" fill="#ffffff" opacity="0.20"/><circle cx="490" cy="541" r="1.35" fill="#ffffff" opacity="0.17"/><circle cx="795" cy="313" r="1.75" fill="#ffffff" opacity="0.22"/><line x1="178" y1="564" x2="288" y2="587" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="614" y1="354" x2="492" y2="262" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="761" y1="586" x2="760" y2="565" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="667" y1="141" x2="645" y2="17" stroke="#ffffff" stroke-width="1" opacity="0.14"/><line x1="619" y1="212" x2="738" y2="221" stroke="#ffffff" stroke-width="1" opacity="0.14"/>
+  <rect width="800" height="600" fill="url(#glow)"/>
+  <rect width="800" height="600" fill="url(#sheen)"/>
+  <g opacity="0.9">
+    <rect x="24" y="24" width="120" height="30" rx="15" fill="#00000030"/>
+    <text x="40" y="44" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5" fill="#ffffffcc">DUMMY</text>
+  </g>
+  <text x="50%" y="88%" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff" opacity="0.95">SMK Sangkuriang 1 Cimahi</text>
+  
+</svg>
